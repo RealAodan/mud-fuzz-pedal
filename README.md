@@ -19,13 +19,11 @@ This repository project contains the circuit specifications and printed circuit 
 | PCB construction | Two-layer FR-4 |
 | Controls | Fuzz, Tone and Volume |
 | Switching | 3PDT mechanical true bypass |
-| Input / Output | 6.35 mm mono audio jacks |
+| Input / Output | 2 x 6.35 mm mono audio jacks |
 | Indicator | Effect-engaged LED |
-| Design software | KiCad |
+
 
 ## Circuit Design
-
-The circuit incorporates several functional sections:
 
 - Two-transistor amplification.
 - Adjustable fuzz intensity.
@@ -34,7 +32,7 @@ The circuit incorporates several functional sections:
 - Mechanical true-bypass switching.
 - LED fuzz on/off.
 
-The circuit schematic was developed in KiCad, with particular to integrating with external components.
+The circuit schematic and PCB layout were developed in KiCad, with particular attention to component selection and integration with external components.
 
 ## Manufacturing and Assembly
 
