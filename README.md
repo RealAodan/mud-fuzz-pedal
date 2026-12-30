@@ -38,7 +38,7 @@ The circuit schematic and PCB layout were developed in KiCad, with particular at
 
 Following PCB fabrication, the electronic components were manually soldered onto the board.
 
-The enclosure was fitted with three potentiometers, a footswitch, an LED, two audio jacks and a DC power connector. These components were then connected to the PCB using insulated wiring.
+The enclosure, which is a pre-made 125B aluminum enclosure, was fitted with three potentiometers, a footswitch, an LED, two audio jacks and a DC power connector. These components were then connected to the PCB using insulated wiring.
 
 ## Tools and Equipment used for this project
 
