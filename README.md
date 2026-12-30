@@ -2,6 +2,17 @@
 
 A custom analog guitar silicon fuzz pedal developed as a personal electrical engineering project, from PCB design to physical assembly.
 
+
+<p align="center">
+  <img src="images/mud-fuzz-off.jpg" width="45%" alt="Mud Fuzz bypassed">
+  <img src="images/mud-fuzz-on.jpg" width="45%" alt="Mud Fuzz engaged">
+</p>
+
+<p align="center">
+  <em>Mud Fuzz — bypassed and engaged</em>
+</p>
+
+
 ## Overview
 
 Mud Fuzz is a transistor-based guitar fuzz pedal designed to produce an muddy and fuzzy adjustable distortion through an analog circuit.
