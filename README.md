@@ -9,7 +9,7 @@ A custom analog guitar silicon fuzz pedal developed as a personal electrical eng
 </p>
 
 <p align="center">
-  <em>Mud Fuzz — bypassed and engaged</em>
+  <em>Mud Fuzz — bypassed and on</em>
 </p>
 
 
