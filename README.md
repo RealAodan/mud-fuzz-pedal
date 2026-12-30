@@ -46,6 +46,7 @@ The enclosure, which is a pre-made 125B aluminum enclosure, was fitted with thre
 - Digital multimeter
 - Soldering iron
 - Oscilloscope
+- A power drill (to drill the holes in the enclosure)
 
 ## Credit
 
